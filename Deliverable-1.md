@@ -124,13 +124,13 @@ This is the requirements that the **Web App** needs
 - **UR08** - The AI agent could have a feedback and suggestion system within the next 3 seconds of sending a message.
 - **UR09** - The system should have a customization view for the user in less than 15 seconds.
 - **UR10** - The system should show general information within the next 10 seconds.
-- **UR11** - The system could display an about as section with information about who we are mission, vision and quality policies in less than 10 seconds.
+- **UR11** - The system could display an **about** as section with information about who we are mission, vision and quality policies in less than 10 seconds.
 - **UR12** - If the user has already logged in, then the system could provide the user with the ability to log out the web application within seconds.
 - **UR13** - The system could allow the user to choose the difficulty of the interviewer chatbot in within the next 10 seconds of the log-in.
 - **UR14** - The user could select the language of the system in general in less than 10 seconds.
 - **UR15** - The AI agent should send incentive messages during the conversation within the next 5 seconds of sending a message.
 - **UR16** - The system software must have a recovery account system in the next 5 seconds of pressing the button.
-- **UR17** - If a user enters incorrect credentials during the log in then the system must display an error message within seconds
+- **UR17** - If a user enters incorrect credentials during the login, then the system must display an error message within seconds
 - **UR18** - The system must allow the user to use a text box to chat with the AI agent.
 - **UR19** - The system must provide a database to administrator about the all the users and administrators that register in the web application within seconds after admin log-in.
 - **UR20** - The system must allow the administrator to delete users in the database within seconds.
