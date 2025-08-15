@@ -119,7 +119,21 @@ This is the requirements that the **Web App** needs
 - **UR03** - The software system shall display all page content and be fully interactive within 2 seconds after navigation to a new page under a stable internet connection.
 - **UR04** - The AI Agent connection to the Web app shall be established and ready for use in less than 20 seconds under normal network conditions.
 - **UR05** - All buttons in the web app must be linked to functions and distributed in **common sensitive** locations.
-
+- **UR06** - The software system shall have a psycho-technic questionary to feed the AI Agent in less than 20 seconds.
+- **UR07** - The AI agent should have a coach interview tool in less than 10 seconds after the log-in.
+- **UR08** - The AI agent could have a feedback and suggestion system within the next 3 seconds of sending a message.
+- **UR09** - The system should have a customization view for the user in less than 15 seconds.
+- **UR10** - The system should show general information within the next 10 seconds.
+- **UR11** - The system could display an about as section with information about who we are mission, vision and quality policies in less than 10 seconds.
+- **UR12** - If the user has already logged in then the system could provide the user with the ability to log out the web application within seconds.
+- **UR13** - The system could allow the user to choose the difficulty of the interviewer chatbotin within the next 10 seconds of the log-in.
+- **UR14** - The user could select the language of the system in general in less than 10 seconds.
+- **UR15** - The AI agent should send incentive mesagges during the conversartion within the next 5 seconds of sending a message.
+- **UR16** - The system software must have a recovery account system in the next 5 seconds of pressing the button.
+- **UR17** - If a user enters incorrect credencials during the log in then the system must display an error mesagge within seconds
+- **UR18** - The system must allow the user to use a text box to chat with the AI agent.
+- **UR19** - The system must provide a database to administratos about the all the users and administrators that register in the web application within seconds after admin log-in.
+- **UR20** - The system must allow the administrator to delete users in the database within seconds.
 ## 3.3 Logical database requirements 
 
 - **DBR01** – The database shall store user account information including username, password, email for all registered users.
