@@ -97,8 +97,13 @@ This is the requirements that the **Web App** needs
 
 ## 3.2 Usability Requirements
 
-- **UR01** - The AI Agent connection to the **Web app** deploys in less than 20 seconds
+- **UR01** - The software system shall only allow registered users to access functionalities after a confirmed log-in.
 - **UR02** - The software system shall allow a first-time user to complete the account registration process in no more than 3 minutes without external assistance.
-- **UR03** - The software system shall display all page content and be fully interactive within 2 seconds after navigation to a new page under a stable internet connection
+- **UR03** - The software system shall display all page content and be fully interactive within 2 seconds after navigation to a new page under a stable internet connection.
 - **UR04** - The AI Agent connection to the Web app shall be established and ready for use in less than 20 seconds under normal network conditions.
-- 
+- **UR05** - All buttons in the web app must be linked to functions and distributed in **common sensitive** locations.
+
+## 3.3 Logical database requirements 
+
+- **DBR01** – The database shall store user account information including username, password, email for all registered users.
+- **DBR02** - 
