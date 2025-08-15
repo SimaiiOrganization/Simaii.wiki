@@ -1,3 +1,5 @@
+# Welcome to the Simaii wiki
+
 # 1. Introduction
 
 This requirements specification describes the **Text-based AI Web Assistant**, designed to help users improve their skills for job interviews. The document defines the context, main functions, user characteristics, and limitations that frame the system’s development.
