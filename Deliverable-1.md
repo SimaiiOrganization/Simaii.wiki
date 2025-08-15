@@ -148,3 +148,7 @@ This is the requirements that the **Web App** needs
 - **CR01** – The system shall be developed as a web application, accessible only through browsers compatible with HTML5, CSS3, and ECMAScript 2021.
 - **CR02** - The system shall integrate with the client’s existing database, maintaining compatibility with PostgreSQL 14 or higher.
 - **CR03** - All textual content and graphical interfaces shall be available in Spanish as the default configuration, with support for English translation.
+
+## 4 Video
+
+https://youtu.be/k9RcnIBClxQ
