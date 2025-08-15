@@ -88,9 +88,14 @@ The product will be delivered as a web application accessible via browser and in
 
 The items in this section are provided as **reference information** and are **not mandatory** parts of the functional scope of the system.
 
-## 3
+## 3 Specific requirements
 
 This is the requirements that the **Web App** needs
 
-## 3.1
+## 3.1 Functions
 
+
+## 3.2 Usability Requirements
+
+- The AI Agent connection to the **Web app** must deploy in less than 20 seconds
+- 
