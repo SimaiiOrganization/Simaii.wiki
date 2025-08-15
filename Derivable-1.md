@@ -87,3 +87,10 @@ The product will be delivered as a web application accessible via browser and in
 ## 2.5. Inclusion of These Items in the Requirements
 
 The items in this section are provided as **reference information** and are **not mandatory** parts of the functional scope of the system.
+
+## 3
+
+This is the requirements that the **Web App** needs
+
+## 3.1
+
