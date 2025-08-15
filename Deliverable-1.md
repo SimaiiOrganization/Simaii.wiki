@@ -94,6 +94,23 @@ This is the requirements that the **Web App** needs
 
 ## 3.1 Functions
 
+- Log in
+- User registration
+- Incorrect credentials message
+- AI Agent Connection
+- Create pre-interview questionary
+- Web page view switch
+- Deploy chat box
+- Account recovery
+- AI feedback and suggestions
+- Interview coaching
+- customization options
+- Interview difficulty settings
+- Web language selection
+- User incentivization during interview
+- Data base admin visualization
+- Delete user
+- Log out
 
 ## 3.2 Usability Requirements
 
