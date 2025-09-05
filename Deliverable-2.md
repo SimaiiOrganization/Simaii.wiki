@@ -34,6 +34,6 @@ https://github.com/SimaiiOrganization/Simaii
 We had a series of meeting when we distributed our tasks, and the future of the project
 
 <img width="590" height="238" alt="managment" src="https://github.com/user-attachments/assets/365a9d52-eca7-4191-b556-c2626915c9a2" />
-<img width="590" height="238" alt="p2" src="https://github.com/user-attachments/assets/1a1a2fc5-a73c-4e23-b01e-bc03b74fe5c7" />
-<img width="590" height="238" alt="p1" src="https://github.com/user-attachments/assets/e2ae85d7-50f4-4c08-b57a-e0e0e5073303" />
+<img width="590" height="380" alt="p2" src="https://github.com/user-attachments/assets/1a1a2fc5-a73c-4e23-b01e-bc03b74fe5c7" />
+<img width="590" height="380" alt="p1" src="https://github.com/user-attachments/assets/e2ae85d7-50f4-4c08-b57a-e0e0e5073303" />
 
