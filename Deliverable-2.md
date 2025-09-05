@@ -1,19 +1,19 @@
-##1) Architecture and Data
+# 1) Architecture and Data
 
-##1.1) Deployment Diagram
+## 1.1) Deployment Diagram
 
 ![Imagen de WhatsApp 2025-09-05 a las 09 32 07_ff4b044a](https://github.com/user-attachments/assets/e032893a-0c0d-4646-a8a9-503554dba79b)
 
-##1.2) Component Diagram
+## 1.2) Component Diagram
 
 ![Imagen de WhatsApp 2025-09-05 a las 09 41 55_9f8018b1](https://github.com/user-attachments/assets/3e0671a4-f644-4600-8736-c1e43d78908b)
 
 
-##1.3) Data model
+## 1.3) Data model
 
 ![Imagen de WhatsApp 2025-09-05 a las 09 43 19_96e870ee](https://github.com/user-attachments/assets/b7290182-bfe6-4fc8-8b12-edaef1c6d031)
 
-##2) Mockups
+# 2) Mockups
 
 Here we share the idea we have for the colors and view of the project
 
@@ -23,13 +23,13 @@ Here we share the idea we have for the colors and view of the project
 <img width="590" height="288" alt="mockup4" src="https://github.com/user-attachments/assets/e3bfb33c-45c9-4f63-9ed6-4d196e9f7acf" />
 
 
-##3) Repository
+# 3) Repository
 
 https://github.com/SimaiiOrganization/Simaii
 
-##4) Video
+# 4) Video
 
-##5) Project management
+# 5) Project management
 
 We had a series of meeting when we distributed our tasks, and the future of the project
 
