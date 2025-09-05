@@ -6,9 +6,12 @@
 
 ##1.2) Component Diagram
 
+![Imagen de WhatsApp 2025-09-05 a las 09 41 55_9f8018b1](https://github.com/user-attachments/assets/3e0671a4-f644-4600-8736-c1e43d78908b)
+
 
 ##1.3) Data model
 
+![Imagen de WhatsApp 2025-09-05 a las 09 43 19_96e870ee](https://github.com/user-attachments/assets/b7290182-bfe6-4fc8-8b12-edaef1c6d031)
 
 ##2) Mockups
 
