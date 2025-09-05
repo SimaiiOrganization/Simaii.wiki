@@ -19,7 +19,7 @@ Here we share the idea we have for the colors and view of the project
 
 <img width="590" height="290" alt="mockup1" src="https://github.com/user-attachments/assets/9997c45e-9432-4045-a8fb-7692cf1a7cc5" />
 <img width="590" height="289" alt="mockup2" src="https://github.com/user-attachments/assets/d1639151-a5a9-4b2f-bcdc-3b4500905a9b" />
-<img width="590" height="289" alt="mockup3" src="https://github.com/user-attachments/assets/b12cb232-bea5-4c61-b86a-bee005e7156c" />
+<img width="590" height="380" alt="mockup3" src="https://github.com/user-attachments/assets/b12cb232-bea5-4c61-b86a-bee005e7156c" />
 <img width="590" height="288" alt="mockup4" src="https://github.com/user-attachments/assets/e3bfb33c-45c9-4f63-9ed6-4d196e9f7acf" />
 
 
