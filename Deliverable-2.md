@@ -29,6 +29,8 @@ https://github.com/SimaiiOrganization/Simaii
 
 # 4) Video
 
+https://youtu.be/wh2-VpmNj9E
+
 # 5) Project management
 
 We had a series of meeting when we distributed our tasks, and the future of the project
