@@ -125,6 +125,11 @@ erDiagram
     USER ||--o{ CONVERSATION : "has"
     CONVERSATION ||--o{ MESSAGE : "contains"
 ```
+## 2. Corporate Image
+<img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/04f09bbe-40d5-4436-9c83-0d8064017584" />
+
+## 3. repository
+readme.md an requirement.txt are incorporated in github.
 
 ## 4. Usability & Acceptance Testing Plan
 
