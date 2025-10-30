@@ -125,3 +125,46 @@ erDiagram
     USER ||--o{ CONVERSATION : "has"
     CONVERSATION ||--o{ MESSAGE : "contains"
 ```
+
+## 4. Usability & Acceptance Testing Plan
+
+### 4.1 Test Objective
+
+Validate Simaii's usability by ensuring that users can register, log in, and interact with the AI chat easily.
+
+### 4.2 User Context
+
+**Target users:** Students and job applicants aged 18–35 familiar with web apps but not necessarily with AI tools.
+
+### 4.3 Tasks
+
+1. Register and log in.
+2. Start a chat with the message "Let's start an interview."
+3. Review previous conversations.
+4. Admin logs in and reviews stored messages.
+
+### 4.4 Recording Tools
+
+* OBS Studio / Loom (video recording)
+* Google Forms (surveys)
+* Django logs
+
+### 4.5 Pre-Test Questions
+
+* Have you used chatbots before?
+* How confident are you using web apps? (1–5)
+
+### 4.6 Post-Test Questions
+
+* How easy was it to complete tasks? (1–5)
+* Were the AI's responses useful? (1–5)
+* Would you use this again? Why?
+
+### 4.7 Results & Analysis
+
+Summarize success rates, completion times, and major issues (e.g., slow responses, unclear navigation).
+
+### 4.8 Conclusions
+
+* Improve UI responsiveness and add message loading indicators.
+* Clarify AI feedback phrasing
