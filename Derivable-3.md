@@ -317,7 +317,7 @@ After testing with **5 participants**, the following results were collected:
 3. Improve input placeholder text for clarity.  
 4. Enhance database indexing to reduce load times.
 
-**Acceptance Criteria Met: **
+**Acceptance Criteria Met:**
 - Functional login system.  
 - Real-time AI chat with Gemini API.  
 - Persistent conversation history.  
