@@ -173,3 +173,28 @@ Summarize success rates, completion times, and major issues (e.g., slow response
 
 * Improve UI responsiveness and add message loading indicators.
 * Clarify AI feedback phrasing
+
+5. ### Product Backlog – Simaii
+
+| ID | User Story | Description | Acceptance Criteria | Priority | Status | Responsible |
+|----|-------------|-------------|----------------------|-----------|----------|--------------|
+| 1 | As a new user, I want to create an account | Allows users to register with username, email, and password | User is created, redirected to login page, and appears in the admin panel | High | ✅ Done | Gabriel |
+| 2 | As a registered user, I want to log in securely | Enables users to log in with their credentials | Login works, invalid credentials show error message | High | ✅ Done | Gabriel |
+| 3 | As a user, I want to access a chat interface | Provides a clean UI where users can send and receive messages | Chat UI displays user and AI messages correctly | High | ✅ Done | Mateo |
+| 4 | As a user, I want to interact with an AI interviewer | Integrates Gemini API for dynamic AI responses | Gemini responds within 10s; message displayed in chat | High | ✅ Done | Felipe |
+| 5 | As a user, I want my conversations to be saved | Stores user messages and AI responses in the database | Conversations are persistent and retrievable | High | 🕓 In Progress | Gabriel |
+| 6 | As an admin, I want to manage users and data | Enables admin to view, edit, and delete users/conversations | Admin panel functional and secure | Medium | ✅ Done | Jeronimo |
+| 7 | As a user, I want the chat to remember my previous sessions | Loads past conversation history when logging back in | Old messages appear in the chat UI | Medium | 🕓 In Progress | Gabriel |
+| 8 | As a user, I want the system to handle API errors gracefully | Prevents crashes when Gemini API fails | Error message shown; system recovers automatically | Medium | ✅ Done | Felipe |
+| 9 | As a user, I want an intuitive and branded interface | Applies consistent color palette, logo, and slogan | Branding visible across all pages | Medium | ✅ Done | Mateo |
+| 10 | As a user, I want feedback from the AI interviewer | AI provides constructive feedback after each response | At least one feedback sentence per message | Low | 🔜 To Do | Felipe |
+| 11 | As a user, I want to log out securely | Ends session and redirects to login | Session cleared and confirmed via Django Auth | Low | ✅ Done | Gabriel |
+| 12 | As a tester, I want to collect usability data | Allows team to measure user satisfaction and identify issues | Surveys, screen recordings, and completion rates tracked | Medium | 🔜 To Do | All |
+| 13 | As a developer, I want automated tests | Adds Django unit tests for models and views | Tests run successfully with `python manage.py test` | Low | 🔜 To Do | All |
+| 14 | As a user, I want responsive design | Interface adapts to desktop and mobile | UI scales correctly on phone/tablet | Medium | ✅ Done | Mateo |
+| 15 | As a product owner, I want to monitor project progress | Weekly updates and retrospectives recorded | Meeting notes available in Wiki | Medium | ✅ Done | All |
+| 16 | As a developer, I want to deploy easily | Provide clear installation and run instructions | `README.md` contains setup steps | High | ✅ Done | Gabriel |
+| 17 | As a user, I want my data to be secure | Use hashed passwords and secure sessions | Passwords encrypted, sessions protected | High | ✅ Done | Gabriel |
+| 18 | As a user, I want fast response times | Optimize Gemini and DB performance | Response time under 3s after Gemini reply | Medium | 🔜 To Do | Felipe |
+| 19 | As a team, we want to document the architecture | Create diagrams and technical wiki | Diagrams uploaded to GitHub Wiki | High | ✅ Done | All |
+| 20 | As a user, I want to reset my password | Allows password recovery via email | Reset link sent to user email | Low | ❌ Pending | Gabriel |
