@@ -126,7 +126,8 @@ erDiagram
     CONVERSATION ||--o{ MESSAGE : "contains"
 ```
 ## 2. Corporate Image
-<img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/04f09bbe-40d5-4436-9c83-0d8064017584" />
+<img width="300" height="300" alt="Simaii logo" src="https://github.com/user-attachments/assets/781fdd27-63e8-4275-8cd7-908c29a5472c" />
+
 
 ## 3. repository
 readme.md an requirement.txt are incorporated in github.
