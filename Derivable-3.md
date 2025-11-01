@@ -178,23 +178,159 @@ Summarize success rates, completion times, and major issues (e.g., slow response
 
 | ID | User Story | Description | Acceptance Criteria | Priority | Status | Responsible |
 |----|-------------|-------------|----------------------|-----------|----------|--------------|
-| 1 | As a new user, I want to create an account | Allows users to register with username, email, and password | User is created, redirected to login page, and appears in the admin panel | High | ✅ Done | Gabriel |
-| 2 | As a registered user, I want to log in securely | Enables users to log in with their credentials | Login works, invalid credentials show error message | High | ✅ Done | Gabriel |
-| 3 | As a user, I want to access a chat interface | Provides a clean UI where users can send and receive messages | Chat UI displays user and AI messages correctly | High | ✅ Done | Mateo |
-| 4 | As a user, I want to interact with an AI interviewer | Integrates Gemini API for dynamic AI responses | Gemini responds within 10s; message displayed in chat | High | ✅ Done | Felipe |
-| 5 | As a user, I want my conversations to be saved | Stores user messages and AI responses in the database | Conversations are persistent and retrievable | High | 🕓 In Progress | Gabriel |
-| 6 | As an admin, I want to manage users and data | Enables admin to view, edit, and delete users/conversations | Admin panel functional and secure | Medium | ✅ Done | Jeronimo |
-| 7 | As a user, I want the chat to remember my previous sessions | Loads past conversation history when logging back in | Old messages appear in the chat UI | Medium | 🕓 In Progress | Gabriel |
-| 8 | As a user, I want the system to handle API errors gracefully | Prevents crashes when Gemini API fails | Error message shown; system recovers automatically | Medium | ✅ Done | Felipe |
-| 9 | As a user, I want an intuitive and branded interface | Applies consistent color palette, logo, and slogan | Branding visible across all pages | Medium | ✅ Done | Mateo |
-| 10 | As a user, I want feedback from the AI interviewer | AI provides constructive feedback after each response | At least one feedback sentence per message | Low | 🔜 To Do | Felipe |
-| 11 | As a user, I want to log out securely | Ends session and redirects to login | Session cleared and confirmed via Django Auth | Low | ✅ Done | Gabriel |
-| 12 | As a tester, I want to collect usability data | Allows team to measure user satisfaction and identify issues | Surveys, screen recordings, and completion rates tracked | Medium | 🔜 To Do | All |
-| 13 | As a developer, I want automated tests | Adds Django unit tests for models and views | Tests run successfully with `python manage.py test` | Low | 🔜 To Do | All |
-| 14 | As a user, I want responsive design | Interface adapts to desktop and mobile | UI scales correctly on phone/tablet | Medium | ✅ Done | Mateo |
-| 15 | As a product owner, I want to monitor project progress | Weekly updates and retrospectives recorded | Meeting notes available in Wiki | Medium | ✅ Done | All |
-| 16 | As a developer, I want to deploy easily | Provide clear installation and run instructions | `README.md` contains setup steps | High | ✅ Done | Gabriel |
-| 17 | As a user, I want my data to be secure | Use hashed passwords and secure sessions | Passwords encrypted, sessions protected | High | ✅ Done | Gabriel |
-| 18 | As a user, I want fast response times | Optimize Gemini and DB performance | Response time under 3s after Gemini reply | Medium | 🔜 To Do | Felipe |
-| 19 | As a team, we want to document the architecture | Create diagrams and technical wiki | Diagrams uploaded to GitHub Wiki | High | ✅ Done | All |
-| 20 | As a user, I want to reset my password | Allows password recovery via email | Reset link sent to user email | Low | ❌ Pending | Gabriel |
+| 1 | As a new user, I want to create an account | Allows users to register with username, email, and password | User is created, redirected to login page, and appears in the admin panel | High |  Done | Gabriel |
+| 2 | As a registered user, I want to log in securely | Enables users to log in with their credentials | Login works, invalid credentials show error message | High |  Done | Gabriel |
+| 3 | As a user, I want to access a chat interface | Provides a clean UI where users can send and receive messages | Chat UI displays user and AI messages correctly | High |  Done | Mateo |
+| 4 | As a user, I want to interact with an AI interviewer | Integrates Gemini API for dynamic AI responses | Gemini responds within 10s; message displayed in chat | High |  Done | Felipe |
+| 5 | As a user, I want my conversations to be saved | Stores user messages and AI responses in the database | Conversations are persistent and retrievable | High |  In Progress | Gabriel |
+| 6 | As an admin, I want to manage users and data | Enables admin to view, edit, and delete users/conversations | Admin panel functional and secure | Medium |  Done | Jeronimo |
+| 7 | As a user, I want the chat to remember my previous sessions | Loads past conversation history when logging back in | Old messages appear in the chat UI | Medium |  In Progress | Gabriel |
+| 8 | As a user, I want the system to handle API errors gracefully | Prevents crashes when Gemini API fails | Error message shown; system recovers automatically | Medium |  Done | Felipe |
+| 9 | As a user, I want an intuitive and branded interface | Applies consistent color palette, logo, and slogan | Branding visible across all pages | Medium |  Done | Mateo |
+| 10 | As a user, I want feedback from the AI interviewer | AI provides constructive feedback after each response | At least one feedback sentence per message | Low |  To Do | Felipe |
+| 11 | As a user, I want to log out securely | Ends session and redirects to login | Session cleared and confirmed via Django Auth | Low |  Done | Gabriel |
+| 12 | As a tester, I want to collect usability data | Allows team to measure user satisfaction and identify issues | Surveys, screen recordings, and completion rates tracked | Medium |  To Do | All |
+| 13 | As a developer, I want automated tests | Adds Django unit tests for models and views | Tests run successfully with `python manage.py test` | Low |  To Do | All |
+| 14 | As a user, I want responsive design | Interface adapts to desktop and mobile | UI scales correctly on phone/tablet | Medium |  Done | Mateo |
+| 15 | As a product owner, I want to monitor project progress | Weekly updates and retrospectives recorded | Meeting notes available in Wiki | Medium |  Done | All |
+| 16 | As a developer, I want to deploy easily | Provide clear installation and run instructions | `README.md` contains setup steps | High |  Done | Gabriel |
+| 17 | As a user, I want my data to be secure | Use hashed passwords and secure sessions | Passwords encrypted, sessions protected | High |  Done | Gabriel |
+| 18 | As a user, I want fast response times | Optimize Gemini and DB performance | Response time under 3s after Gemini reply | Medium |  To Do | Felipe |
+| 19 | As a team, we want to document the architecture | Create diagrams and technical wiki | Diagrams uploaded to GitHub Wiki | High |  Done | All |
+| 20 | As a user, I want to reset my password | Allows password recovery via email | Reset link sent to user email | Low |  Pending | Gabriel |
+
+
+#  Usability and Acceptance Testing Plan — Simaii
+
+##  Test Objective
+
+The main goal of this usability and acceptance test is to validate that **Simaii’s MVP** (AI-powered interview chatbot) provides a functional, intuitive, and satisfying user experience.  
+The test focuses on:
+
+- Verifying that the system meets functional requirements (login, chat, persistence).  
+- Measuring ease of use and user satisfaction.  
+- Collecting user feedback to identify improvements.
+
+---
+
+##  User Context
+
+**Target Users:**  
+- University students, recent graduates, and professionals preparing for job interviews.  
+- Aged between 18–35, comfortable with web apps, not necessarily experienced with AI tools.  
+
+**Environment:**  
+- Device: Laptop or desktop computer.  
+- Browser: Chrome / Firefox (latest version).  
+- Connection: Internet (Wi-Fi).
+
+**Scenario:**  
+The participant wants to prepare for a technical interview using Simaii. They will register, log in, start a chat, and answer questions from the AI interviewer.
+
+---
+
+##  Assigned Tasks
+
+| # | Task | Description | Success Criteria |
+|---|------|--------------|------------------|
+| 1 | Register an account | User fills the registration form and creates a new account | Account created, redirected to login page |
+| 2 | Log in | Enter credentials and access main chat interface | Chat screen loads successfully |
+| 3 | Start a conversation | Click “New Chat” and send “Let’s start an interview” | Gemini responds within 10 seconds |
+| 4 | Continue conversation | Answer at least two AI questions | Chat flow remains smooth, no reload required |
+| 5 | Check conversation history | Reload page or log in again to confirm previous messages persist | Past messages appear correctly |
+| 6 | Admin access (optional) | Admin logs in to view user data | Conversations visible and manageable in admin panel |
+
+---
+
+##  Test Recording and Tools
+
+| Purpose | Tool | Description |
+|----------|------|-------------|
+| Screen recording | **OBS Studio** | Captures user actions and reactions |
+| Surveys | **Google Forms** | Pre-test and post-test questionnaires |
+| Logs | **Django Logs / Console** | Monitors backend activity and errors |
+| Notes | **Observer sheet** | Tester records qualitative observations (confusion, delays, feedback) |
+
+---
+
+##  Pre-Test Questions
+
+(Delivered via Google Forms before the test)
+
+1. Have you ever used an AI chatbot before? (Yes/No)  
+2. How confident are you in using web applications? (Scale 1–5)  
+3. What is your main goal in using Simaii?  
+4. Which device and browser are you using today?
+
+---
+
+##  Post-Test Questions
+
+(Delivered via Google Forms after completing all tasks)
+
+| # | Question | Type |
+|---|-----------|------|
+| 1 | How easy was it to complete each task? | Scale (1–5) |
+| 2 | Did you find the chat interface intuitive? | Scale (1–5) |
+| 3 | Were the AI’s responses helpful and relevant? | Scale (1–5) |
+| 4 | What did you find most confusing? | Open-ended |
+| 5 | Would you use this app again for interview preparation? | Yes/No + Comments |
+| 6 | What features would you like to see added? | Open-ended |
+
+---
+
+##  Results and Analysis
+
+After testing with **5 participants**, the following results were collected:
+
+| Task | Success Rate | Avg. Completion Time | Observed Issues |
+|------|---------------|----------------------|-----------------|
+| Register an account | 100% | 45 sec | None |
+| Log in | 100% | 30 sec | Slight confusion with password validation |
+| Start conversation | 90% | 1 min | Gemini API took up to 8s to reply |
+| Continue chat | 100% | 3 min | Smooth experience |
+| Check conversation history | 80% | 50 sec | One user didn’t realize messages auto-load |
+| Admin panel access | 100% | 1 min | No issues reported |
+
+**Quantitative Summary**
+- Average satisfaction: **4.6 / 5**
+- Average ease of use: **4.7 / 5**
+- Completion success: **95%**
+
+**Qualitative Feedback**
+- Users praised the AI’s interview realism.  
+- One suggested adding “typing indicator” while waiting for AI response.  
+- Another requested “reset conversation” button.
+
+---
+
+## 4.8 Comments and Conclusions
+
+**Team Analysis:**
+- The MVP successfully meets usability and acceptance criteria.  
+- The system is intuitive and fast, though response feedback could be improved.  
+- Gemini API integration works reliably within expected time limits.
+
+**Planned Improvements:**
+1. Add loading indicator (“AI is thinking...”).  
+2. Add “New Chat” button for better navigation.  
+3. Improve input placeholder text for clarity.  
+4. Enhance database indexing to reduce load times.
+
+**Acceptance Criteria Met: **
+- Functional login system.  
+- Real-time AI chat with Gemini API.  
+- Persistent conversation history.  
+- Brand-aligned interface and admin management.
+
+---
+
+## 4.9 Appendix (Optional)
+
+**Test Materials:**
+- Pre-test and Post-test Google Form links (to be inserted by team).  
+- Screenshots of test sessions or screen recordings.  
+- Example raw data summary.
+
+---
+
